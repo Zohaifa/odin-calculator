@@ -17,7 +17,7 @@ body {
 .display {
     height: 30%;
     width: 100%;
-    padding: 5px 3px 10px 3px;
+    padding: 5px 3px 5px 3px;
 }
 
 .screen{
@@ -25,4 +25,70 @@ body {
     width:100%;
     background-color: rgba(12, 131, 34, 0.623);
     border-radius: 10px;
+}
+
+/* Button parts */
+.buttons{
+    padding: 10px;
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+}
+
+.digit-space{
+    width: 60%;
+    height: 100%
+}
+
+.operation-space{
+    width: 40%;
+    height: 100%;
+}
+
+.digit-space{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.digit-space > .row{
+    display: flex;
+    justify-content: space-around;
+    height: 25%;
+}
+
+.digit-space > .row > div {
+    border: 2px solid black;
+    border-radius: 5px;
+    background-color: rgb(168, 168, 168);
+    height:80%;
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: larger;
+}
+
+.operation-space{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.operation-space > .row{
+    display: flex;
+    justify-content: space-around;
+    height: 33%;
+}
+
+.operation-space > .row > div {
+    border: 2px solid black;
+    border-radius: 5px;
+    background-color: rgb(168, 168, 168);
+    height:80%;
+    width: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: larger;
 }
