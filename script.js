@@ -10,13 +10,13 @@ const multiply = (a, b) => {
     return a*b;
 }
 
-const division = (a, b) => {
+const divide = (a, b) => {
     return a/b;
 }
 
-let firstVar, operation, secondVar;
+let frontVar =  0, operation, backVar = 0;
 
-const operator = (firstVar, operation, secondVar) => {
+const operate = (firstVar, operation, secondVar) => {
     let result;
     switch (operation) {
         case "+":
@@ -31,10 +31,44 @@ const operator = (firstVar, operation, secondVar) => {
             break;
     
         case "/":
-            result = division(firstVar, secondVar);
+            result = divide(firstVar, secondVar);
             break;
     
         default:
             break;
     }
+    return result
+}
+
+let buttons = Array.from(document.querySelectorAll(".row>div"))
+let displayNum = document.querySelector(".screen");
+displayNum.innerText = frontVar;
+
+const isNumOrOp = (content) =>{
+    if(content >= '0' && content <= '9'){
+        return 'num';
+    }
+    else return 'op';
+}
+
+const updateNum = (num) => {
+    console.log(num);
+    frontVar = frontVar*10 + parseFloat(num);
+    displayNum.innerText = frontVar;
+}
+
+for(let button of buttons){
+    button.addEventListener("click", ()=>{
+        let content = button.innerText;
+        switch (isNumOrOp(content)) {
+            case "num":
+                updateNum(content);
+                break;
+            case "op":
+                updateOp(content);
+                break;
+            default:
+                break;
+        }
+    })
 }

@@ -25,6 +25,11 @@ body {
     width:100%;
     background-color: rgba(12, 131, 34, 0.623);
     border-radius: 10px;
+    font-size: 50px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    color: rgb(0, 34, 8)
 }
 
 /* Button parts */
@@ -92,3 +97,5 @@ body {
     justify-content: center;
     font-size: larger;
 }
+
+
