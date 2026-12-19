@@ -1,3 +1,4 @@
+/* basic */
 *{
     box-sizing: border-box;
 }
@@ -20,6 +21,8 @@ body {
     padding: 5px 3px 5px 3px;
 }
 
+/* screen */
+
 .screen{
     height:100%;
     width:100%;
@@ -27,9 +30,20 @@ body {
     border-radius: 10px;
     font-size: 50px;
     display: flex;
-    justify-content: right;
-    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-end;
     color: rgb(0, 34, 8)
+}
+
+.front-num{
+    padding-right: 0.5em;
+    opacity: 75%;
+}
+.back-num{
+    font-size: 80%;
+    opacity: 50%;
+    padding-right: 0.1em;
 }
 
 /* Button parts */
